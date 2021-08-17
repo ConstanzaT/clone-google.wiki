@@ -7,6 +7,6 @@ En este ejercicio utilicé **Google Dev Tools**, **Visual Studio Code**, **Html5
 ![](https://github.com/ConstanzaT/clone-google/blob/main/css/estructura-html-google-clone.jpg)
 
 
-Resultado Final:
+# Resultado Final:
 
 ![](https://github.com/ConstanzaT/clone-google/blob/main/css/google.JPG)
